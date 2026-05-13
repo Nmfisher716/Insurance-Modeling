@@ -1,6 +1,6 @@
-# Insurance-Modeling
+# MLR Insurance Modeling
 
-Applied statistics project by Nicholas Fisher, Felix Arroyo Viglino, and Myungje Kim for STAT 633A (Linear Regression) under Dr. Kerr.
+Applied statistics project focused on Multiple Linear Regression (MLR) modeling using a medical insurance dataset by Nicholas Fisher, Felix Arroyo Viglino, and Myungje Kim for STAT 633A (Linear Regression) under Dr. Kerr.
 
 ## Project Overview
 This project explores medical insurance charge prediction using multiple linear regression techniques in R. The analysis focuses on identifying important demographic and health-related predictors associated with insurance costs.
